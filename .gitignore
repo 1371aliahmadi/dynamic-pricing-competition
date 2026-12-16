@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+duopoly_feedback.data
+.venv/
+.DS_Store
