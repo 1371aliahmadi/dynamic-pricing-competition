@@ -1,6 +1,6 @@
 # Optimisation through Algorithms — Dynamic Pricing
 
-![tests](https://github.com/1371aliahmadi/optimisation-through-algorithms/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/1371aliahmadi/dynamic-pricing-competition/actions/workflows/tests.yml/badge.svg)
 
 Nine pricing algorithms for a two-airline revenue-management game. They go from a hand-made
 rule to online learning, linear programming, dynamic programming and reinforcement learning,
